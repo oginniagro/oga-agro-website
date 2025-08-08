@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OGA Agro Export Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>OGA Agro Export Hub</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">Aggregation</a></li>
+                <li><a href="#">Processing</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Building Africa’s Largest Agro Export Network</h2>
+        <p>From farm to global market — fully secured, tracked, and processed.</p>
+        <button onclick="alert('Coming Soon!')">Learn More</button>
+    </section>
+
+    <footer>
+        <p>© 2025 OGA Agro Export Hub. Licensed under Apache 2.0</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
